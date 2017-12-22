@@ -1,1 +1,1 @@
-Powered by EWWE.NET
+Powered by [EWWE.NET](www.ewwe.net)
