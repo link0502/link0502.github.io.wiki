@@ -1,8 +1,1 @@
-# 主题修改
-blog\themes\prontera\source\css\prontera.css 修改CSS
-
-`padding-left: 50px;`
-
-# 注意事项
-
-`根目录中添加 README、CNAME`
+遵循内心，好好做自己。
